@@ -1,0 +1,5 @@
+{
+  "heartbeat": { "status": 0, "msg": "connect ETIMEDOUT 203.0.113.10:443", "localDateTime": "2026-12-08 09:50:00" },
+  "monitor": { "name": "Site de exemplo", "url": "https://exemplo.com.br" },
+  "msg": "[Site de exemplo] [🔴 Down] connect ETIMEDOUT 203.0.113.10:443"
+}
